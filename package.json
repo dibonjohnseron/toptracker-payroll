@@ -1,6 +1,6 @@
 {
   "name": "toptracker-payroll",
-  "displayName": "Toptracker payroll",
+  "displayName": "TopTracker Payroll",
   "version": "0.0.1",
   "description": "Generate payroll report",
   "author": "Dibon John Seron",
@@ -10,6 +10,8 @@
     "package": "plasmo package"
   },
   "dependencies": {
+    "@date-fns/tz": "^1.4.1",
+    "date-fns": "^4.1.0",
     "plasmo": "0.90.5",
     "react": "18.2.0",
     "react-dom": "18.2.0"
@@ -26,6 +28,9 @@
   "manifest": {
     "host_permissions": [
       "https://*/*"
+    ],
+    "permissions": [
+      "tabs"
     ]
   }
 }
